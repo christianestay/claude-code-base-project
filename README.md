@@ -235,4 +235,4 @@ MIT
 
 ## Author
 
-**netxa** — Built with Claude Code for Claude Code.
+**cestay@atomix.cl** — Built with Claude Code for Claude Code.
